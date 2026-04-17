@@ -1,0 +1,3 @@
+------ Build started: Project: project, Configuration: Debug Any CPU ------
+project -> C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\bin\project.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========

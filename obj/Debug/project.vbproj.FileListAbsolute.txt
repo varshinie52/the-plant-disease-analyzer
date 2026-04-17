@@ -1,0 +1,9 @@
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\bin\project.dll
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\bin\project.pdb
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\bin\project.xml
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\obj\Debug\project.Resources.resources
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\obj\Debug\project.vbproj.GenerateResource.Cache
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\obj\Debug\project.dll
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\obj\Debug\project.xml
+C:\Users\ELCOT\OneDrive\Documents\Visual Studio 2008\Projects\project\project\obj\Debug\project.pdb
